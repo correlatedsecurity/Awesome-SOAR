@@ -74,6 +74,7 @@
 - [Playbooks Automation components part 2 by TheHive Cortex](https://github.com/TheHive-Project/Cortex-Analyzers/tree/master/responders)
 - [Playbooks Automation components by WALKOFF](https://github.com/nsacyber/WALKOFF/tree/master/apps)
 - [Playbooks Automation components by LogRhythm](https://github.com/LogRhythm-Labs)
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ## User-Communities
 
